@@ -1,0 +1,17 @@
+{
+  "name": "tmdb-stremio-addon",
+  "version": "1.0.2",
+  "private": true,
+  "description": "Stremio metadata addon powered by TMDB",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10",
+    "dotenv": "^16.4.5"
+  }
+}
